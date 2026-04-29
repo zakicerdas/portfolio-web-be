@@ -5,7 +5,7 @@
 
 generator client {
   provider = "prisma-client"
-  output   = "../generated/prisma"
+  output   = "../generated"
 }
 
 datasource db {
@@ -15,4 +15,5 @@ datasource db {
 // === User Model ===
 // Defined in: ./models/user.prisma
 // @include ./models/user.prisma
+
 
